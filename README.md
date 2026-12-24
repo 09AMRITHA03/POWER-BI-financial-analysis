@@ -1,2 +1,16 @@
 # POWER-BI-financial-analysis
-A financial analysis project on Walmart using Microsoft Power BI, covering financial position, financial performance and cash flow analysis.
+Walmart Financial Analysis – Power BI
+Project Overview
+Financial analysis of Walmart using Microsoft Power BI to understand its financial position, performance and cash flow.
+
+Tools & Technologies
+- Microsoft Power BI
+- Microsoft Excel
+- DAX
+
+Dashboard Pages
+1. Financial Position (Balance Sheet) (FY2024–FY2025)
+2. Financial Performance (Income Statement) (FY2023–FY2025)
+3. Cash Flow Analysis (Pending)
+
+Project Status: In Progress
